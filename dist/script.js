@@ -13,27 +13,25 @@ const menu = [
   ]}
 ];
 
-// Add a local image path and a descriptive alt text here when a dish photo is ready.
-// Stock photographs are illustrative; they are not photographs of SPOT's portions.
 const menuPhotos = {
-  'Beef Shawarma': ['assets/shawarma.jpg', 'Shawarma wrapped in paper'],
-  'Beef Burrito': ['assets/menu/burrito.jpg', 'A wrapped burrito'],
-  'Vegetable Burrito': ['assets/menu/vegetable-burrito.jpg', 'A wrap filled with vegetables'],
-  'Fried Rice': ['assets/menu/fried-rice.jpg', 'Fried rice with vegetables in a bowl'],
-  'Regular Meatballs': ['assets/menu/meatballs.jpg', 'Fried meatballs served with dipping sauce'],
-  'Honey Glazed Meatballs': ['assets/menu/meatballs.jpg', 'Meatballs with sauce, an illustrative serving'],
-  'Fried Kebabs with Fries': ['assets/menu/kebabs.jpg', 'Kebabs served on a wooden tray'],
-  'Gima with Bread': null,
-  'Chapati': ['assets/menu/chapati.jpg', 'Chapati flatbreads in a woven basket'],
-  'Rolex': ['assets/menu/rolex.jpg', 'An egg-filled Rolex breakfast wrap in Uganda'],
-  'Chips Masala': ['assets/fries.jpg', 'Golden potato fries, an illustrative serving'],
+  'Beef Shawarma': ['assets/menu/beef-shawarma.jpg', 'Beef Shawarma'],
+  'Beef Burrito': ['assets/menu/beef-burrito.jpg', 'Beef Burrito'],
+  'Vegetable Burrito': ['assets/menu/vegetable-burrito.jpg', 'Vegetable Burrito'],
+  'Fried Rice': ['assets/menu/fried-rice.jpg', 'Fried Rice'],
+  'Regular Meatballs': ['assets/menu/regular-meatballs.jpg', 'Regular Meatballs'],
+  'Honey Glazed Meatballs': ['assets/menu/honey-glazed-meatballs.jpg', 'Honey Glazed Meatballs'],
+  'Fried Kebabs with Fries': ['assets/menu/fried-kebabs-with-fries.jpg', 'Fried Kebabs with Fries'],
+  'Gima with Bread': ['assets/menu/gima-with-bread.jpg', 'Gima with Bread'],
+  'Chapati': ['assets/menu/chapati.jpg', 'Chapati'],
+  'Rolex': ['assets/menu/rolex.jpg', 'Rolex'],
+  'Chips Masala': ['assets/menu/chips-masala.jpg', 'Chips Masala'],
   'Sweet Potato Fries': ['assets/menu/sweet-potato-fries.jpg', 'Sweet potato fries with dipping sauce'],
-  'Normal Ertib': null,
-  'Special Ertib': null,
+  'Normal Ertib': ['assets/menu/normal-ertib.jpg', 'Normal Ertib'],
+  'Special Ertib': ['assets/menu/special-ertib.jpg', 'Special Ertib'],
   'Pineapple Juice': ['assets/pineapple.jpg', 'Pineapple juice in a glass'],
-  'Magnum Juice': null,
-  'Mojito': ['assets/menu/mojito.jpg', 'A mojito with fresh lime and mint'],
-  'Lemonoid Juice': null,
+  'Magnum Juice': ['assets/menu/magnum-juice.jpg', 'Magnum Juice'],
+  'Mojito': ['assets/menu/mojito.jpg', 'Mojito'],
+  'Lemonoid Juice': ['assets/menu/lemonoid-juice.jpg', 'Lemonoid Juice'],
   'Extra Ketchup': ['assets/menu/ketchup.jpg', 'Tomato ketchup in a ceramic bowl'],
   'Extra Mayonnaise': ['assets/menu/mayonnaise.jpg', 'Mayonnaise in a bowl'],
   'Takeaway Box': ['assets/menu/takeaway.jpg', 'A cardboard takeaway container']
