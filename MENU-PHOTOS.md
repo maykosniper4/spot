@@ -1,6 +1,8 @@
 # Updating menu photos
 
-Put your photographs in `dist/assets/menu/`, then edit `menuPhotos` in `dist/script.js`.
+Put your photographs in `dist/assets/menu/`, then edit `menuPhotos` in `dist/menu-data.js`.
+
+Run `node build-shares.cjs` from the repository root to preview item links locally. Vercel runs this automatically when deploying.
 
 All 21 entries have photos. Replace the matching file or update its path in the menu. Cards use a centered square crop. The five remaining stock photos are listed in `dist/photo-credits.html`.
 

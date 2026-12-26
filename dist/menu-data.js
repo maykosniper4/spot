@@ -1,0 +1,48 @@
+const menu = [
+  { id: 'food', title: 'Food', subtitle: 'The main event', items: [
+    ['Beef Shawarma',350],['Beef Burrito',300],['Vegetable Burrito',200],['Fried Rice',250],
+    ['Regular Meatballs',300,'With chips or rice'],['Honey Glazed Meatballs',350,'With chips or rice'],
+    ['Fried Kebabs with Fries',400],['Gima with Bread',200],['Chapati',50,'Per piece'],
+    ['Rolex',150,'Chapati + Eggs'],['Chips Masala',200],['Sweet Potato Fries',150],['Normal Ertib',70],['Special Ertib',100]
+  ]},
+  { id: 'drinks', title: 'Drinks', subtitle: 'Sip something good', items: [
+    ['Pineapple Juice',150],['Magnum Juice',150],['Mojito',350],['Lemonoid Juice',100]
+  ]},
+  { id: 'extras', title: 'Extras', subtitle: 'A little something extra', items: [
+    ['Extra Ketchup',30],['Extra Mayonnaise',30],['Takeaway Box',30]
+  ]}
+];
+
+const menuPhotos = {
+  'Beef Shawarma': ['assets/menu/beef-shawarma.jpg', 'Beef Shawarma'],
+  'Beef Burrito': ['assets/menu/beef-burrito.jpg', 'Beef Burrito'],
+  'Vegetable Burrito': ['assets/menu/vegetable-burrito.jpg', 'Vegetable Burrito'],
+  'Fried Rice': ['assets/menu/fried-rice.jpg', 'Fried Rice'],
+  'Regular Meatballs': ['assets/menu/regular-meatballs.jpg', 'Regular Meatballs'],
+  'Honey Glazed Meatballs': ['assets/menu/honey-glazed-meatballs.jpg', 'Honey Glazed Meatballs'],
+  'Fried Kebabs with Fries': ['assets/menu/fried-kebabs-with-fries.jpg', 'Fried Kebabs with Fries'],
+  'Gima with Bread': ['assets/menu/gima-with-bread.jpg', 'Gima with Bread'],
+  'Chapati': ['assets/menu/chapati.jpg', 'Chapati'],
+  'Rolex': ['assets/menu/rolex.jpg', 'Rolex'],
+  'Chips Masala': ['assets/menu/chips-masala.jpg', 'Chips Masala'],
+  'Sweet Potato Fries': ['assets/menu/sweet-potato-fries.jpg', 'Sweet potato fries with dipping sauce'],
+  'Normal Ertib': ['assets/menu/normal-ertib.jpg', 'Normal Ertib'],
+  'Special Ertib': ['assets/menu/special-ertib.jpg', 'Special Ertib'],
+  'Pineapple Juice': ['assets/pineapple.jpg', 'Pineapple juice in a glass'],
+  'Magnum Juice': ['assets/menu/magnum-juice.jpg', 'Magnum Juice'],
+  'Mojito': ['assets/menu/mojito.jpg', 'Mojito'],
+  'Lemonoid Juice': ['assets/menu/lemonoid-juice.jpg', 'Lemonoid Juice'],
+  'Extra Ketchup': ['assets/menu/ketchup.jpg', 'Tomato ketchup in a ceramic bowl'],
+  'Extra Mayonnaise': ['assets/menu/mayonnaise.jpg', 'Mayonnaise in a bowl'],
+  'Takeaway Box': ['assets/menu/takeaway.jpg', 'A cardboard takeaway container']
+};
+
+function itemId(name) {
+  return 'item-' + name.toLowerCase().replace(/\s+/g, '-');
+}
+
+function sharePath(name) {
+  return '/share/' + itemId(name) + '.html';
+}
+
+if (typeof module !== 'undefined') module.exports = { menu, menuPhotos, itemId, sharePath };
