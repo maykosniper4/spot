@@ -59,3 +59,21 @@ document.querySelectorAll('[data-filter]').forEach(button => button.addEventList
   renderMenu(button.dataset.filter);
 }));
 renderMenu();
+
+const copyMenu = document.querySelector('#copy-menu');
+const menuLink = document.querySelector('#menu-link');
+let copyTimer;
+copyMenu.addEventListener('click', async () => {
+  clearTimeout(copyTimer);
+  try {
+    await navigator.clipboard.writeText(menuLink.value);
+    menuLink.hidden = true;
+    copyMenu.textContent = 'Copied!';
+    copyTimer = setTimeout(() => { copyMenu.textContent = 'Copy link'; }, 2200);
+  } catch {
+    menuLink.hidden = false;
+    menuLink.focus();
+    menuLink.select();
+    copyMenu.textContent = 'Copy link';
+  }
+});
