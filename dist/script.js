@@ -4,9 +4,12 @@ function renderItem([name, price, note]) {
   return `<article id="${id}" class="menu-item${photo ? '' : ' menu-item--no-photo'}">
     ${photo ? `<img class="menu-photo" src="${photo[0]}" alt="${photo[1]}" width="720" height="480" loading="lazy" decoding="async">` : '<div class="menu-photo-placeholder"><span>Photo coming soon</span></div>'}
     <div class="menu-item-details"><p class="item-name">${name}${note ? `<span class="item-note">${note}</span>` : ''}</p><span class="price">${price}<small>ETB</small></span></div>
+    <div class="item-actions">
     <button type="button" class="share-item" aria-label="Share ${name}" aria-haspopup="dialog" data-name="${name}" data-price="${price}">
       <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="5" cy="12" r="3"/><circle cx="18" cy="5" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8 10.5 15 7M8 13.5 15 17"/></svg>Share
     </button>
+    <button type="button" class="add-item" data-add="${id}" aria-label="Add ${name} to cart">+ Add</button>
+    </div>
   </article>`;
 }
 

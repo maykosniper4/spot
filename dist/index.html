@@ -5,6 +5,7 @@
   <title>SPOT Fast Food — Good Food. Bright Moments.</title>
   <meta name="description" content="Explore the SPOT Fast Food menu: shawarma, burritos, meatballs, fresh drinks and more. All prices in Ethiopian Birr (ETB).">
   <link rel="icon" href="assets/spot-logo.png"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="menu.css">
+  <link rel="stylesheet" href="cart.css">
 </head>
 <body>
   <header class="header"><a class="brand" href="#" aria-label="SPOT Fast Food home"><img src="assets/spot-logo.png" alt=""><span>SPOT<span class="brand-sub">FAST FOOD</span></span></a><nav aria-label="Main navigation"><a href="#menu">Our menu</a><a class="nav-button" href="#about">Meet your spot</a></nav></header>
@@ -49,6 +50,27 @@
       <input id="item-link" aria-label="Item link to copy" readonly hidden>
     </div>
   </dialog>
+  <div class="order-bar">
+    <a href="tel:+251953224803" aria-label="Call SPOT on 0953224803"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 3H3q-1 0-1 2c1 9 8 16 17 17q2 0 2-1v-4l-5-2-2 2a17 17 0 0 1-7-7l2-2z"/></svg>Call SPOT</a>
+    <button id="open-cart" aria-haspopup="dialog">Cart (0)</button>
+  </div>
+  <span id="cart-status" class="sr-only" role="status"></span>
+  <dialog id="cart" aria-labelledby="cart-title">
+    <form method="dialog"><button aria-label="Close cart">×</button></form>
+    <h2 id="cart-title">Your cart</h2>
+    <div id="cart-lines"></div>
+    <div id="cart-summary">
+      <div class="cart-total">Total <strong id="total"></strong></div>
+      <button id="review">Order</button>
+      <div id="checkout" hidden>
+        <p>Tap Send in Telegram to place your order with SPOT. We’ll reply in the same chat.</p>
+        <a id="telegram-order" target="_blank" rel="noopener noreferrer">Continue to Telegram</a>
+        <button id="edit-cart">Edit cart</button>
+      </div>
+    </div>
+    <a class="call-spot" href="tel:+251953224803">Call 0953224803</a>
+  </dialog>
   <script src="menu-data.js"></script>
   <script src="script.js"></script>
+  <script src="cart.js"></script>
 </body></html>
